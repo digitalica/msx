@@ -35,3 +35,28 @@ file waarin de tabs omgezet zijn naar spaties.
 [BlueMSX](http://bluemsx.msxblue.com/)
 
 [Overzicht emulator zone](http://www.emulator-zone.com/doc.php/msx/)
+
+
+## 🏛️ Historische Publicaties & MCM Referenties
+
+Veel van de utilities in deze repository zijn destijds ontwikkeld voor of gepubliceerd in het toonaangevende Nederlandse **MSX Computer Magazine (MCM)** (later bekend als *MSX Computer & Club Magazine* / *MCCM*), of verschenen op de bijbehorende coverdisks en in de welbekende **Listingboeken**. 
+
+Dankzij het online archief van [msxcomputermagazine.nl](https://www.msxcomputermagazine.nl/) kun je de originele pagina's en uitgaven direct online raadplegen:
+
+### 🔍 Tracer (`tracer.tsr`)
+*   **Publicatie:** Uitgebreid gereviewd en besproken in:
+    *   [MSX Computer Magazine #54 (juni 1992)](https://www.msxcomputermagazine.nl/nr-54-jun-1992/)
+    *   [MSX Computer Magazine #55 (juli/augustus 1992)](https://www.msxcomputermagazine.nl/nr-55-jul-aug-1992/)
+*   **Achtergrond:** Ontwikkeld onder de vlag van het **MST (MSX Software Team)** als een geavanceerde, MemMan-compatibele TSR (Terminate and Stay Resident) debugger. Waar de standaard MSX-BASIC `TRON`/`TROFF` commando's de grafische schermen verstoorden, liet Tracer ontwikkelaars via een elegant pop-up venster (`CMD TRACER`) regel voor regel door hun BASIC-code stappen zonder de actieve schermmodus te beïnvloeden.
+
+### 🐭 Mousor (`mousor.tsr`)
+*   **Publicatie:** Geïntroduceerd in [MSX Computer Magazine #52 (maart 1992)](https://www.msxcomputermagazine.nl/nr-52-mrt-1992/). De bijbehorende coverdisk (**MCM-D51**) bevatte de BASIC-installatiecode om de TSR in het mappergeheugen te laden. Tevens te vinden op de [MCM Verzameldisks](https://www.msxcomputermagazine.nl/mcm-verzameldisks/) onder het bestand `MCM-T1_Utilities.dsk`.
+*   **Achtergrond:** Een slimme TSR-driver die muisbewegingen direct vertaalde naar cursortoets-signalen, waardoor klassieke toetsenbord-gestuurde software en spelletjes ineens soepel met een MSX-muis te besturen waren.
+
+### 🕹️ Joysor (`joysor.tsr`)
+*   **Publicatie:** Oorspronkelijk gepubliceerd in [MSX Computer Magazine #11 (november 1986)](https://www.msxcomputermagazine.nl/nr-11-nov-1986/). Vanwege de grote populariteit is de listing later herpubliceerd in [MSX Listingboek 2](https://www.msxcomputermagazine.nl/listingboek-2/) (1988) en verzameld op de [MCM Verzameldisks](https://www.msxcomputermagazine.nl/mcm-verzameldisks/).
+*   **Achtergrond:** De joystick-tegenhanger van Mousor, die joystick-richtingen omzet in cursortoetsen om keyboard-only games eenvoudig met een pookje te kunnen spelen.
+
+### 💾 Koppie (`koppie.gen` / `koppi2d.gen` / `kopp64.gen`)
+*   **Publicatie:** Oorspronkelijk gedocumenteerd in [MSX Computer Magazine #18 (november 1987)](https://www.msxcomputermagazine.nl/nr-18-nov-1987/). Geavanceerdere smaken (voor 2 drives en 64KB MSX2) volgden in [MSX Computer Magazine #25 (september 1988)](https://www.msxcomputermagazine.nl/nr-25-sep-1988/). De volledige listings stonden tevens in [MSX Listingboek 2](https://www.msxcomputermagazine.nl/listingboek-2/) en op de [MCM Verzameldisks](https://www.msxcomputermagazine.nl/mcm-verzameldisks/).
+*   **Achtergrond:** Een uiterst efficiënt disk-kopieerprogramma. De repository bevat diverse geoptimaliseerde smaken, waaronder de `KOPP2D` variant (voor systemen met twee fysieke diskdrives) en `KOPP64` (geoptimaliseerd om maximaal gebruik te maken van het 64KB RAM segment op MSX2 machines).
